@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dlg:window PUBLIC "-//OpenOffice.org//DTD OfficeDocument 1.0//EN" "dialog.dtd">
+<dlg:window xmlns:dlg="http://openoffice.org/2000/dialog" xmlns:script="http://openoffice.org/2000/script" dlg:id="DeadlinePanelDialog" dlg:left="0" dlg:top="0" dlg:width="176" dlg:height="135" dlg:closeable="false" dlg:moveable="false" dlg:withtitlebar="false" dlg:withmenubar="false">
+ <dlg:bulletinboard>
+  <dlg:text dlg:id="labelJudul" dlg:tab-index="0" dlg:left="4" dlg:top="7" dlg:width="166" dlg:height="10" dlg:value="Pengingat Deadline"/>
+  <dlg:text dlg:id="labelDeadline" dlg:tab-index="1" dlg:left="4" dlg:top="20" dlg:width="166" dlg:height="13" dlg:value="Deadline saat ini: belum diatur"/>
+  <dlg:text dlg:id="labelCountdown" dlg:tab-index="7" dlg:left="4" dlg:top="33" dlg:width="166" dlg:height="15" dlg:value="00 hari 00 jam 00 menit 00 detik" dlg:align="center" dlg:valign="center"/>
+  <dlg:titledbox dlg:id="deadlineFrameSetting" dlg:tab-index="2" dlg:left="4" dlg:top="50" dlg:width="166" dlg:height="78">
+   <dlg:title dlg:value="Pengaturan"/>
+  </dlg:titledbox>
+  <dlg:text dlg:id="labelDeadlineSetting" dlg:tab-index="3" dlg:left="11" dlg:top="62" dlg:width="52" dlg:height="10" dlg:value="Deadline"/>
+  <dlg:datefield dlg:id="datefieldDeadlineSetting" dlg:tab-index="4" dlg:left="11" dlg:top="74" dlg:width="86" dlg:height="14" dlg:tag="Masukkan tanggal deadline" dlg:help-text="Tanggal Deadline" dlg:strict-format="true" dlg:date-format="short_DDMMYYYY" dlg:dropdown="true"/>
+  <dlg:timefield dlg:id="timefieldDeadlineSettings" dlg:tab-index="5" dlg:left="100" dlg:top="74" dlg:width="36" dlg:height="14" dlg:tag="Masukkan jam deadline" dlg:help-text="Waktu Deadline" dlg:strict-format="true" dlg:spin="true"/>
+  <dlg:button dlg:id="saveButtonSetting" dlg:tab-index="6" dlg:left="11" dlg:top="94" dlg:width="152" dlg:height="24" dlg:value="Simpan Deadline"/>
+ </dlg:bulletinboard>
+</dlg:window>
